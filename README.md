@@ -7,6 +7,8 @@ tool that queries leave balances from SQLite/Postgres, deterministic guardrails
 All policy documents and employee data in this repo are **synthetic** (made up for
 this assignment).
 
+**Demo video (3 min 44 sec, narration):** https://deepannkargupta0.github.io/goaified-helpdesk-demo/
+
 ---
 
 ## What it does
